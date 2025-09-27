@@ -1,0 +1,173 @@
+/* Custom CSS for a clean and modern look with full responsiveness */
+*{
+    padding: 0;
+    margin:  0;
+    box-sizing: border-box;
+}
+
+
+
+:root {
+    --primary-color: #4C72B0;
+    --primary-light-color: #6A90C2;
+    --secondary-color: #F8F9FA;
+    --text-color-dark: #343A40;
+    --text-color-light: #F8F9FA;
+    --border-color: #CED4DA;
+    --box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    --hover-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+ body {
+   background-color: #e3f2fd;
+   /* background: linear-gradient(135deg, #E2EBF5, #F5F7FA);*/
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    
+
+
+}
+
+.card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: var(--box-shadow);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--hover-shadow);
+}
+
+.card-header {
+    background: linear-gradient(90deg, var(--primary-color), var(--primary-light-color));
+    color: var(--text-color-light);
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.card-body {
+    padding: 2rem;
+    background-color: white;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+
+.form-label {
+    color: var(--text-color-dark);
+    font-weight: 500;
+}
+
+.form-control {
+    border: 1px solid var(--border-color);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(76, 114, 176, 0.25);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    padding: 0.75rem;
+    font-weight: bold;
+    border-radius: 0.5rem;
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-light-color);
+    border-color: var(--primary-light-color);
+    transform: translateY(-2px);
+}
+
+.card-footer {
+    background-color: var(--secondary-color);
+    border-top: none;
+    padding: 1.5rem;
+    text-align: center;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+
+.card-footer a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+    display: inline-block;
+}
+
+.card-footer a:hover {
+    color: var(--primary-light-color);
+    text-decoration: underline;
+    transform: scale(1.05);
+}
+
+.form-check-input:checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+@media (max-width: 575.98px) {
+    body {
+        padding: 0.5rem;
+    }
+    .card-header h2 {
+        font-size: 1.25rem;
+    }
+    .card-body {
+        padding: 1.5rem;
+    }
+    .card-footer {
+        padding: 1rem;
+    }
+}
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .card-body {
+        padding: 1.75rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .card {
+        max-width: 600px;
+    }
+}
+
+.msg {
+  background-color: #d9edf7 !important;
+  color: #31708f !important;
+  padding: 10px 15px !important;
+  border: 1px solid #bce8f1 !important;
+  border-radius: 4px !important;
+  margin-bottom: 15px !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: 'Space Grotesk', 'Open Sans', Arial, sans-serif;
+}
